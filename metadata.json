@@ -1,0 +1,7 @@
+{
+  "name": "نور - Noop Prayer Companion",
+  "description": "تطبيق عصري لمواقيت الصلاة، القبلة، والأذكار مع مساعد ذكي للدعاء.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
